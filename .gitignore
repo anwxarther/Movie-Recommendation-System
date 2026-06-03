@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Dataset files
+dataset/
+*.csv
+*.xlsx
+
+# Model files (optional — you may upload small .pkl manually)
+*.pkl
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+*.log

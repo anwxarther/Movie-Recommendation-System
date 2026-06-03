@@ -139,4 +139,3 @@ Top Similar Movies Displayed
 ```
 
 ---
-# Movie-Recommendation-System
